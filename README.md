@@ -1,117 +1,57 @@
-<p align="center">
-  <a href="#meus-projetos">Português</a> • 
-  <a href="#my-projects">English</a>
-</p>
+**Português** | [English](README.en.md)
 
----
-``PT-BR``
-# Meus Projetos
+# Samuel Zanatta
 
-Bem-vindo ao meu repositório de Portfólio. Aqui estão todos os meus projetos já desenvolvidos, sejam os iniciais da minha jornada de aprendizado quanto os que estou trabalhando atualmente.
+Desenvolvedor back-end .NET, vindo do suporte técnico N3. Crio ferramentas para problemas que vivi no suporte.
+Hoje sou Analista de Suporte Técnico Sênior (N3) e busco atuar com desenvolvimento.
 
-Aqui você encontrará vários projetos que desenvolvi enquanto aprendia conceitos de programação, novas linguagens, ferramentas e etc. Este repositório reflete meu progresso e dedicação em me tornar um desenvolvedor mais capacitado.
+[Site e currículo](https://zanatta97.github.io/) | [LinkedIn](https://www.linkedin.com/in/samuelzanatta/) | [sa.zanatta@hotmail.com](mailto:sa.zanatta@hotmail.com)
 
-## Índice
-- [Sobre o Repositório](#sobre-o-repositório)
-- [Tecnologias Utilizadas](#tecnologias-utilizadas)
-- [Projetos Incluídos](#projetos-incluídos)
-- [Contato](#contato)
+## Projetos em destaque
 
-## Sobre o Repositório
-Este repositório foi criado para armazenar e compartilhar os projetos que desenvolvi durante meus estudos. Ele está organizado em diferentes pastas que representam etapas do meu aprendizado e as diferentes tecnologias nas quais já me aventurei. Segue estrutura de pastas:
+### Controle Financeiro
 
-- ``Android``: Projetos desenvolvidos para a plataforma **Android** enquanto aprendia para o meu TCC do Curso Técnico.
-- ``C``: Projetos relacionados ao curso de Lógica de Programação da Faculdade.
-- ``CSharp``: Projetos em **C#** e em **.NET**.
-- ``Linx``: Projetos que desenvolvi para facilitar o trabalho dos colaboradores durante o meu período de trabalho na Linx.
-- ``Outros``: Arquivos de projetos que não se enquadraram em nenhuma outra categoria.
-- ``PHP``: Projetos de APIs criadas em PHP para uso em conjunto com as aplicações Android.
-- ``Tecnico Sinodal``: Projetos realizados durante o curso técnico no Colégio Sinodal.
-- ``Utils``: Arquivos aleatórios.
+Sistema web de finanças pessoais com vários usuários e ambientes que podem ser compartilhados.
 
-## Tecnologias Utilizadas
-Os projetos neste repositório utilizam diversas linguagens e tecnologias, incluindo:
+- **Problema:** controlar finanças pessoais, da família e de uma empresa no mesmo sistema, sem misturar os dados.
+- **Solução:** os dados ficam separados por ambiente. Ao trocar de ambiente, a API emite um novo JWT com o ambiente escolhido embutido.
+- **Stack:** .NET 10, ASP.NET Core, EF Core e SQL Server no back-end; React 19 e TypeScript no front-end.
+- **Situação:** no ar, hospedado no Azure e com testes automatizados no back-end.
+- **Como foi feito:** desenvolvi o back-end manualmente; o front-end foi construído com auxílio do Claude Code.
 
-- ``C#``
-- ``.NET Core``
-- ``Entity Framework``
-- ``Java``
-- ``Delphi(Pascal)``
-- ``PHP``
-- ``HTML``
-- ``CSS``
-- ``Outras``
+[Abrir o sistema](https://delightful-glacier-09fe1b210.7.azurestaticapps.net/) | [Código](https://github.com/Zanatta97/ControleFinanceiro)
 
-## Projetos Incluídos
-Alguns dos projetos presentes neste repositório incluem:
+### Fullset
 
-1. ``Projeto TreinamentoHelp`` - Projeto de console em **C#** para aprimorar meus conhecimentos em POO e Arquitetura Limpa 
-2. ``Projetos Android`` - Aplicativos criados durante minha exploração na plataforma Android, onde também desenvolvi meu TCC do curso Técnico do Colégio Sinodal Progresso de Montenegro em 2020.
-3. ``Projetos do Curso Técnico`` - Incluem exercícios e projetos desenvolvidos durante o curso técnico no Colégio Sinodal.
+Aplicativo de treino para cadastrar fichas, registrar cada série e acompanhar o progresso. Os repositórios usam o nome ProjetoAcademia.
 
-## Contato
+- **Problema:** quem treina precisa seguir a ficha, registrar as séries e controlar o descanso na hora e, depois, ver se está progredindo.
+- **Solução:** um app com banco SQLite local, timer de descanso e telas de progresso, e uma API em Clean Architecture com contas de usuário.
+- **Stack:** .NET 10, ASP.NET Core, EF Core e SQL Server/Azure SQL na API; React Native, Expo e TypeScript no app.
+- **Situação:** em desenvolvimento. A API tem testes de unidade e de integração e deploy no Azure por GitHub Actions.
 
-Se você quiser entrar em contato comigo, pode me encontrar no [LinkedIn](https://www.linkedin.com/in/samuelzanatta/) ou enviar um e-mail para sa.zanatta@hotmail.com.
+[Código da API](https://github.com/Zanatta97/ProjetoAcademiaAPI) | [Código do app](https://github.com/Zanatta97/ProjetoAcademiaFront)
 
-Obrigado por visitar meu repositório!
+## Outros projetos
 
-<br>
-<br>
+| Projeto | O que é | Stack | Situação |
+|---|---|---|---|
+| [ValidadorScript](https://github.com/Zanatta97/ValidadorScript) | Aplicativo desktop para validar scripts de banco Oracle e SQL Server | C#, WinForms | Em desenvolvimento: já lê e confere o arquivo de conexão; a validação do script ainda não está pronta |
+| API de Metas de Analistas | API REST para metas de analistas de suporte | .NET 10 | Projeto de estudo |
+| Extensão Jira | Extensão do Chrome que agiliza a busca de issues para colegas do suporte | JavaScript | Ferramenta de uso interno |
 
-****
-_______
+## Estudos antigos
 
-<br>
-<br>
+As pastas deste repositório guardam exercícios e projetos de aprendizado. Elas mostram o caminho até aqui, não o meu padrão atual de código. Algumas apontam para repositórios próprios.
 
-``EN``
-# My Projects
-
-Welcome to my Portfolio repository. Here are all the projects I've developed, ranging from the initial ones in my software development learning journey to the ones that I'm currently working.
-
-Here, you will find various projects I developed while learning programming concepts, new programming languages and tools. This repository reflects my progress and dedication to becoming a more skilled developer.
-
-## Table of Contents
-- [About the Repository](#about-the-repository)
-- [Technologies Used](#technologies-used)
-- [Included Projects](#included-projects)
-- [Contact](#contact)
-
-## About the Repository
-This repository was created to store and share the projects I developed during my studies. It is organized into different folders representing stages of my learning and practical experiences, such as:
-
-- ``Android``: Projects developed for the **Android** platform while working on the final project for my software development course.
-- ``C``: Projects related to the Programming Logic course for college.
-- ``CSharp``: Projects in **C#** and **.NET**.
-- ``Linx``: Internal tools I developed to enhance team productivity during my time at Linx.
-- ``Outros``: Projects that would not fit in any other category.
-- ``PHP``: **PHP APIs** developed to work together with my Android Apps.
-- ``Tecnico Sinodal``: Projects completed during the technical course at Colégio Sinodal..
-- ``Utils``: Just some random files.
-
-## Technologies Used
-The projects in this repository utilize a variety of languages and technologies, including:
-
-- ``C#``
-- ``.NET Core``
-- ``Entity Framework``
-- ``Java``
-- ``Delphi(Pascal)``
-- ``PHP``
-- ``HTML``
-- ``CSS``
-- ``Others``
-
-## Includes
-Some of the projects included in this repository are:
-
-1. ``Projeto TreinamentoHelp`` - A **C#** Console App to enhance my abilities in OOP and Clean Architecture.
-2. ``Android Projects`` - Applications created during my exploration of the Android platform, including my final project (TCC) for the Technical Course at Colégio Sinodal Progresso de Montenegro in 2020.
-3. ``Technical Course Projects`` - Exercises and projects completed during the technical course at Colégio Sinodal.
-
-## Contact
-
-If you want to get in touch with me, you can find me on [LinkedIn](https://www.linkedin.com/in/samuelzanatta/) or send an email to sa.zanatta@hotmail.com.
-
-Thank you for visiting my repository!
-
+| Pasta | Conteúdo |
+|---|---|
+| `Android` | Aplicativos em Java, de quando aprendi Android para o TCC do curso técnico |
+| `C` | Exercícios de lógica de programação da faculdade |
+| `CSharp` | Atalhos para repositórios em C#, como `TreinamentoHelp` (console, POO) e `VendasApi` (prova de conceito de API de vendas) |
+| `Linx` | Pequenas ferramentas para o suporte, como um sorteador de casos para revisão, em C e em JavaScript |
+| `Outros` | Uma paleta de cores em CSS e SCSS |
+| `PHP` | Exercícios de banco de dados, APIs para os aplicativos Android e um site de restaurante |
+| `React` | Exercícios de um curso de React e o front-end de um projeto de estudo |
+| `Tecnico Sinodal` | Trabalhos do curso Técnico em Informática, em PHP e Delphi |
+| `Utils` | Anotações de comandos do Git |
