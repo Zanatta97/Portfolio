@@ -82,7 +82,7 @@ Passo a passo para configuração da conexão ao banco de dados:
 
 5 - no appsettings.json adicionar a connection string:
 	"ConnectionStrings": {
-		"DefaultConnection": "Server=MTZNOTFS052903\\MSSQLSERVER1;Database=METAS_DB;User Id=cnp;Password=REMOVIDA;"
+		"DefaultConnection": "Server=SEU_SERVIDOR;Database=METAS_DB;User Id=SEU_USUARIO;Password=SUA_SENHA;"
 	}
 
 6 - no program.cs mapear a conexão, antes do app.Build(). Ex.:
