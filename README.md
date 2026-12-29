@@ -27,7 +27,7 @@ Aplicativo de treino para cadastrar fichas, registrar cada série e acompanhar o
 
 - **Problema:** quem treina precisa seguir a ficha, registrar as séries e controlar o descanso na hora e, depois, ver se está progredindo.
 - **Solução:** um app com banco SQLite local, timer de descanso e telas de progresso, e uma API em Clean Architecture com contas de usuário.
-- **Stack:** .NET 10, ASP.NET Core, EF Core e SQL Server/Azure SQL na API; React Native, Expo e TypeScript no app.
+- **Stack:** .NET 11, ASP.NET Core, EF Core e SQL Server/Azure SQL na API; React Native, Expo e TypeScript no app.
 - **Situação:** em desenvolvimento. A API tem testes de unidade e de integração e deploy no Azure por GitHub Actions.
 
 [Código da API](https://github.com/Zanatta97/ProjetoAcademiaAPI) | [Código do app](https://github.com/Zanatta97/ProjetoAcademiaFront)
