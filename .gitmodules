@@ -7,9 +7,9 @@
 [submodule "CSharp/VendasAPI"]
 	path = CSharp/VendasAPI
 	url = https://github.com/Zanatta97/VendasApi.git
-[submodule "Linx/EstensaoJiraLinx"]
-	path = Linx/EstensaoJiraLinx
-	url = https://github.com/Zanatta97/ExtensaoJiraLinx.git
+[submodule "Linx/jira-extension-linx-automotive"]
+	path = Linx/jira-extension-linx-automotive
+	url = https://github.com/Zanatta97/jira-extension-linx-automotive.git
 [submodule "CSharp/ApiMetasAnalistas"]
 	path = CSharp/ApiMetasAnalistas
 	url = https://github.com/Zanatta97/ApiMetasAnalistas
