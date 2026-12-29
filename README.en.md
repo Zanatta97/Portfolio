@@ -27,7 +27,7 @@ A workout app for setting up routines, logging every set and tracking progress. 
 
 - **Problem:** at the gym, people need to follow a routine, log their sets and time their rest on the spot and, later, see whether they are making progress.
 - **Solution:** an app with a local SQLite database, a rest timer and progress screens, and a Clean Architecture API with user accounts.
-- **Stack:** .NET 10, ASP.NET Core, EF Core and SQL Server/Azure SQL for the API; React Native, Expo and TypeScript for the app.
+- **Stack:** .NET 11, ASP.NET Core, EF Core and SQL Server/Azure SQL for the API; React Native, Expo and TypeScript for the app.
 - **Status:** in development. The API has unit and integration tests and deploys to Azure through GitHub Actions.
 
 [API source code](https://github.com/Zanatta97/ProjetoAcademiaAPI) | [App source code](https://github.com/Zanatta97/ProjetoAcademiaFront)
