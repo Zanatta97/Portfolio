@@ -37,8 +37,8 @@ Aplicativo de treino para cadastrar fichas, registrar cada série e acompanhar o
 | Projeto | O que é | Stack | Situação |
 |---|---|---|---|
 | [ValidadorScript](https://github.com/Zanatta97/ValidadorScript) | Aplicativo desktop para validar scripts de banco Oracle e SQL Server | C#, WinForms | Em desenvolvimento: já lê e confere o arquivo de conexão; a validação do script ainda não está pronta |
-| API de Metas de Analistas | API REST para metas de analistas de suporte | .NET 10 | Projeto de estudo |
-| Extensão Jira | Extensão do Chrome que agiliza a busca de issues para colegas do suporte | JavaScript | Ferramenta de uso interno |
+| [API de Metas de Analistas](https://github.com/Zanatta97/ApiMetasAnalistas) | API REST para metas de analistas de suporte | .NET 10 | Projeto de estudo |
+| [Extensão Jira](https://github.com/Zanatta97/jira-extension-linx-automotive) | Extensão do Chrome que agiliza a busca de issues para colegas do suporte | JavaScript | Ferramenta de uso interno |
 
 ## Estudos antigos
 

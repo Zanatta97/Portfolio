@@ -37,8 +37,8 @@ A workout app for setting up routines, logging every set and tracking progress. 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
 | [ValidadorScript](https://github.com/Zanatta97/ValidadorScript) | Desktop app for validating Oracle and SQL Server database scripts | C#, WinForms | In development: it already reads and checks the connection file; script validation itself is not ready yet |
-| Analyst Goals API | REST API for support analysts' goals | .NET 10 | Study project |
-| Jira extension | Chrome extension that makes it faster for support colleagues to find issues | JavaScript | Internal tool |
+| [Analyst Goals API](https://github.com/Zanatta97/ApiMetasAnalistas) | REST API for support analysts' goals | .NET 10 | Study project |
+| [Jira extension](https://github.com/Zanatta97/jira-extension-linx-automotive) | Chrome extension that makes it faster for support colleagues to find issues | JavaScript | Internal tool |
 
 ## Older studies
 
