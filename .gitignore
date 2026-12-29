@@ -1,0 +1,12 @@
+# Saída de compilação do Gradle/Android
+build/
+
+# Cache do Gradle
+.gradle/
+
+# Configuração local do Android Studio/IntelliJ
+.idea/
+
+# Saída de compilação do .NET
+bin/
+obj/
